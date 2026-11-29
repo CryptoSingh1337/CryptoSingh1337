@@ -74,46 +74,46 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Java                     14 hrs 41 mins      ██████████░░░░░░░░░░░░░░░   39.69 % 
-Markdown                 8 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
-Python                   2 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
-TypeScript               2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
-YAML                     2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
+Java                     12 hrs 30 mins      ████████████░░░░░░░░░░░░░   47.92 % 
+Markdown                 6 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   23.87 % 
+Python                   2 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 % 
+JSON                     1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+YAML                     54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
 
 🔥 Editors: 
-Claude Code              21 hrs 29 mins      ███████████████░░░░░░░░░░   58.06 % 
-IntelliJ IDEA            15 hrs 27 mins      ██████████░░░░░░░░░░░░░░░   41.78 % 
-Sublime Text             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Claude Code              14 hrs 44 mins      ██████████████░░░░░░░░░░░   56.51 % 
+IntelliJ IDEA            11 hrs 17 mins      ███████████░░░░░░░░░░░░░░   43.27 % 
+Sublime Text             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 💻 Operating System: 
-Mac                      26 hrs 56 mins      ██████████████████░░░░░░░   72.78 % 
-Windows                  10 hrs 4 mins       ███████░░░░░░░░░░░░░░░░░░   27.22 % 
+Mac                      20 hrs 40 mins      ████████████████████░░░░░   79.23 % 
+Windows                  5 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   20.77 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 hrs 23 mins (68.61%)
+⏱ AI Coding Time: 17 hrs 44 mins (68.02%)
 
-✍️ 28,084 lines written by AI, 11,889 lines written by hand (70.26% AI-written)
+✍️ 18,063 lines written by AI, 9,905 lines written by hand (64.58% AI-written)
 
-🔤 21,757,146 Input Tokens, 5,173,238 Output Tokens
+🔤 15,987,394 Input Tokens, 3,122,049 Output Tokens
 
-💵 $389.03 Estimated AI Cost This Week
+💵 $274.02 Estimated AI Cost This Week
 
-🧠 64 AI Sessions, 245 AI Prompts
+🧠 50 AI Sessions, 182 AI Prompts
 
-Opus                     29,415 lines        ████████████████████████░   97.04 % 
-Fable                    897 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+Opus                     18,140 lines        ████████████████████████░   95.29 % 
+Fable                    897 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 70.26% of written lines came from AI
-📚 Verbose Prompter — average 4,675 characters per prompt
+⚖️ Balanced with AI — 64.58% of written lines came from AI
+📚 Verbose Prompter — average 4,882 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 39.26% of changed lines were hand-edited
+🚀 High AI Trust — 47.09% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/11/2026 07:39:32 UTC
+ Last Updated on 29/11/2026 07:10:47 UTC
 <!--END_SECTION:waka-->
