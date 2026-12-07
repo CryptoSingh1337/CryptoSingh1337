@@ -44,13 +44,13 @@
 
 [![wakatime](https://wakatime.com/badge/user/b9df6102-292d-4e04-8c49-0347a58ded19.svg)](https://wakatime.com/@b9df6102-292d-4e04-8c49-0347a58ded19)
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-491%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-495%20hrs%2052%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 259.1 kB Used in GitHub's Storage 
+> 📦 259.7 kB Used in GitHub's Storage 
  > 
-> 🏆 2,338 Contributions in the Year 2026
+> 🏆 2,367 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -62,9 +62,9 @@
 
 ```text
 🌞 Morning                1145 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
-🌆 Daytime                13086 commits       ██████░░░░░░░░░░░░░░░░░░░   25.36 % 
-🌃 Evening                20873 commits       ██████████░░░░░░░░░░░░░░░   40.45 % 
-🌙 Night                  16504 commits       ████████░░░░░░░░░░░░░░░░░   31.98 % 
+🌆 Daytime                13100 commits       ██████░░░░░░░░░░░░░░░░░░░   25.37 % 
+🌃 Evening                20880 commits       ██████████░░░░░░░░░░░░░░░   40.44 % 
+🌙 Night                  16512 commits       ████████░░░░░░░░░░░░░░░░░   31.98 % 
 ```
 
 
@@ -74,44 +74,45 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Java                     12 hrs 16 mins      ███████████░░░░░░░░░░░░░░   42.43 % 
-Markdown                 9 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   31.49 % 
-Python                   2 hrs 43 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
-TypeScript               1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
-Bash                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
+Markdown                 12 hrs 30 mins      █████████░░░░░░░░░░░░░░░░   35.48 % 
+Java                     12 hrs 16 mins      █████████░░░░░░░░░░░░░░░░   34.84 % 
+Python                   5 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+TypeScript               1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
+Bash                     41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
 
 🔥 Editors: 
-Claude Code              20 hrs 39 mins      ██████████████████░░░░░░░   71.36 % 
-IntelliJ IDEA            8 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   28.54 % 
-Sublime Text             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Claude Code              24 hrs 20 mins      █████████████████░░░░░░░░   69.05 % 
+IntelliJ IDEA            10 hrs 52 mins      ████████░░░░░░░░░░░░░░░░░   30.86 % 
+Sublime Text             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 💻 Operating System: 
-Mac                      26 hrs 31 mins      ███████████████████████░░   91.67 % 
-Windows                  2 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+Mac                      26 hrs 31 mins      ███████████████████░░░░░░   75.26 % 
+Windows                  8 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   24.74 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 47 mins (78.75%)
+⏱ AI Coding Time: 27 hrs 20 mins (77.55%)
 
-✍️ 14,887 lines written by AI, 4,508 lines written by hand (76.76% AI-written)
+✍️ 26,373 lines written by AI, 4,784 lines written by hand (84.65% AI-written)
 
-🔤 15,673,692 Input Tokens, 3,913,312 Output Tokens
+🔤 18,452,237 Input Tokens, 4,867,760 Output Tokens
 
-💵 $280.84 Estimated AI Cost This Week
+💵 $341.13 Estimated AI Cost This Week
 
-🧠 48 AI Sessions, 216 AI Prompts
+🧠 53 AI Sessions, 261 AI Prompts
 
-Opus                     15,539 lines        █████████████████████████   100.00 % 
+Opus                     28,246 lines        █████████████████████████   100.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 76.76% of written lines came from AI
-📚 Verbose Prompter — average 4,903 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 34.05% of changed lines were hand-edited
+🤖 AI-Driven — 84.65% of written lines came from AI
+📚 Verbose Prompter — average 5,144 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 23.68% of changed lines were hand-edited
 ```
 
 
- Last Updated on 06/12/2026 07:18:02 UTC
+ Last Updated on 07/12/2026 07:53:54 UTC
 <!--END_SECTION:waka-->
