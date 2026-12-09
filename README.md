@@ -9,33 +9,23 @@
   <a href="https://www.saransh.pro/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile-cards/link-website-dark.svg">
-      <img alt="saransh.pro" src="profile-cards/link-website-light.svg" height="40">
-    </picture>
-  </a>
+      <img alt="saransh.pro" src="profile-cards/link-website-light.svg" height="40"></picture></a>
   <a href="https://github.com/CryptoSingh1337">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile-cards/link-github-dark.svg">
-      <img alt="GitHub @CryptoSingh1337" src="profile-cards/link-github-light.svg" height="40">
-    </picture>
-  </a>
+      <img alt="GitHub @CryptoSingh1337" src="profile-cards/link-github-light.svg" height="40"></picture></a>
   <a href="https://linkedin.com/in/saransh-kumar-2k19/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile-cards/link-linkedin-dark.svg">
-      <img alt="LinkedIn" src="profile-cards/link-linkedin-light.svg" height="40">
-    </picture>
-  </a>
+      <img alt="LinkedIn" src="profile-cards/link-linkedin-light.svg" height="40"></picture></a>
   <a href="https://medium.com/@cryptosingh1337">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile-cards/link-medium-dark.svg">
-      <img alt="Medium" src="profile-cards/link-medium-light.svg" height="40">
-    </picture>
-  </a>
+      <img alt="Medium" src="profile-cards/link-medium-light.svg" height="40"></picture></a>
   <a href="mailto:lunaticdevs1337@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile-cards/link-email-dark.svg">
-      <img alt="Email" src="profile-cards/link-email-light.svg" height="40">
-    </picture>
-  </a>
+      <img alt="Email" src="profile-cards/link-email-light.svg" height="40"></picture></a>
 </p>
 
 <picture>
@@ -89,17 +79,13 @@
 <a href="https://github.com/CryptoSingh1337">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile-cards/contributions-dark.svg">
-    <img alt="GitHub contributions over the last 12 months" src="profile-cards/contributions-light.svg" width="100%">
-  </picture>
-</a>
+    <img alt="GitHub contributions over the last 12 months" src="profile-cards/contributions-light.svg" width="100%"></picture></a>
 
 <p align="center">
   <a href="https://beacon.saransh.pro/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile-cards/project-1-dark.svg">
-      <img alt="Beacon: Beacon is a high-performance Go-based feature flag platform with a custom rule engine (~400 ns evaluation), dynamic rollouts, multi-environment support, RBAC, and audit trails." src="profile-cards/project-1-light.svg" width="49%">
-    </picture>
-  </a>
+      <img alt="Beacon: Beacon is a high-performance Go-based feature flag platform with a custom rule engine (~400 ns evaluation), dynamic rollouts, multi-environment support, RBAC, and audit trails." src="profile-cards/project-1-light.svg" width="49%"></picture></a>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile-cards/project-2-dark.svg">
     <img alt="Themis: Themis is a rule and decision management platform for teams that need to author, review, version, build, and deploy business logic with confidence." src="profile-cards/project-2-light.svg" width="49%">
