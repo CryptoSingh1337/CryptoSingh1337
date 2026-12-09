@@ -43,7 +43,7 @@
       "description": "Beacon is a high-performance Go-based feature flag platform with a custom rule engine (~400 ns evaluation), dynamic rollouts, multi-environment support, RBAC, and audit trails.",
       "url": "https://beacon.saransh.pro/",
       "badge": "",
-      "tags": ["Go", "Nuxt.js", "PostgreSQL", "Antlr"]
+      "tags": ["Go", "Nuxt.js", "PostgreSQL", "ANTLR"]
     },
     {
       "name": "Themis",
