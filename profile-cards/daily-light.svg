@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="298" viewBox="0 0 960 298" fill="none" role="img" aria-labelledby="card-title card-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="992" height="314" viewBox="-8 -8 992 314" fill="none" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Coding by day</title>
   <desc id="card-desc">Coding time per day: Wed 2 5h 22m, Thu 3 8h 54m, Fri 4 6h 7m, Sat 5 3h 16m, Sun 6 6h 18m, Mon 7 7h 47m, Tue 8 12h 55m. Total 50h 23m, most on Tue 8 with 12h 55m.</desc>
   <style>
@@ -30,37 +30,37 @@
       .fade, .cover-x, .cover-y, .blink { animation: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="959" height="297" rx="11.5" fill="#f7f7f4" stroke="#dadad3"/>
+  <rect x="0.5" y="0.5" width="975" height="297" rx="11.5" fill="#f7f7f4" stroke="#dadad3"/>
   <g class="fade">
     <rect x="24" y="28" width="7" height="7" rx="1.5" fill="#161616"/>
     <text x="40" y="35" class="ttl">CODING BY DAY</text>
-    <text x="936" y="35" text-anchor="end" class="bdg">LAST 7 DAYS</text>
-    <line x1="24" y1="50.5" x2="936" y2="50.5" stroke="#dadad3"/>
+    <text x="952" y="35" text-anchor="end" class="bdg">LAST 7 DAYS</text>
+    <line x1="24" y1="50.5" x2="952" y2="50.5" stroke="#dadad3"/>
   </g>
 
   <g class="fade" style="animation-delay:60ms">
     <text x="24" y="76" class="mt">DAILY AVG <tspan style="fill:#161616;font-weight:600">7H 11M</tspan></text>
-    <text x="936" y="76" text-anchor="end" class="mt">TOTAL <tspan style="fill:#161616;font-weight:600">50H 23M</tspan></text>
+    <text x="952" y="76" text-anchor="end" class="mt">TOTAL <tspan style="fill:#161616;font-weight:600">50H 23M</tspan></text>
   </g>
-  <line x1="89.14" y1="254" x2="89.14" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="89.14" y1="254" x2="89.14" y2="200" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="66.64" y="199.5" width="45" height="55" fill="#f7f7f4" style="animation:uncover-y 315ms steps(7,end) 150ms backwards"/>
-  <g class="fade" style="animation-delay:465ms"><rect x="63.44" y="178" width="51.4" height="16" fill="#f7f7f4"/><text x="89.14" y="190" text-anchor="middle" class="mt" style="fill:#161616">5h 22m</text></g>
-  <text x="89.14" y="276" text-anchor="middle" class="mt">WED 2</text>
-  <line x1="219.43" y1="254" x2="219.43" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="219.43" y1="254" x2="219.43" y2="160" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="196.93" y="159.5" width="45" height="95" fill="#f7f7f4" style="animation:uncover-y 540ms steps(12,end) 230ms backwards"/>
-  <g class="fade" style="animation-delay:770ms"><rect x="193.73" y="138" width="51.4" height="16" fill="#f7f7f4"/><text x="219.43" y="150" text-anchor="middle" class="mt" style="fill:#161616">8h 54m</text></g>
-  <text x="219.43" y="276" text-anchor="middle" class="mt">THU 3</text>
-  <line x1="349.71" y1="254" x2="349.71" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="349.71" y1="254" x2="349.71" y2="184" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="327.21" y="183.5" width="45" height="71" fill="#f7f7f4" style="animation:uncover-y 405ms steps(9,end) 310ms backwards"/>
-  <g class="fade" style="animation-delay:715ms"><rect x="327.46" y="162" width="44.5" height="16" fill="#f7f7f4"/><text x="349.71" y="174" text-anchor="middle" class="mt" style="fill:#161616">6h 7m</text></g>
-  <text x="349.71" y="276" text-anchor="middle" class="mt">FRI 4</text>
-  <line x1="480" y1="254" x2="480" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="480" y1="254" x2="480" y2="216" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="457.5" y="215.5" width="45" height="39" fill="#f7f7f4" style="animation:uncover-y 225ms steps(5,end) 390ms backwards"/>
-  <g class="fade" style="animation-delay:615ms"><rect x="454.3" y="194" width="51.4" height="16" fill="#f7f7f4"/><text x="480" y="206" text-anchor="middle" class="mt" style="fill:#161616">3h 16m</text></g>
-  <text x="480" y="276" text-anchor="middle" class="mt">SAT 5</text>
-  <line x1="610.29" y1="254" x2="610.29" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="610.29" y1="254" x2="610.29" y2="184" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="587.79" y="183.5" width="45" height="71" fill="#f7f7f4" style="animation:uncover-y 405ms steps(9,end) 470ms backwards"/>
-  <g class="fade" style="animation-delay:875ms"><rect x="584.59" y="162" width="51.4" height="16" fill="#f7f7f4"/><text x="610.29" y="174" text-anchor="middle" class="mt" style="fill:#161616">6h 18m</text></g>
-  <text x="610.29" y="276" text-anchor="middle" class="mt">SUN 6</text>
-  <line x1="740.57" y1="254" x2="740.57" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="740.57" y1="254" x2="740.57" y2="168" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="718.07" y="167.5" width="45" height="87" fill="#f7f7f4" style="animation:uncover-y 495ms steps(11,end) 550ms backwards"/>
-  <g class="fade" style="animation-delay:1045ms"><rect x="714.87" y="146" width="51.4" height="16" fill="#f7f7f4"/><text x="740.57" y="158" text-anchor="middle" class="mt" style="fill:#161616">7h 47m</text></g>
-  <text x="740.57" y="276" text-anchor="middle" class="mt">MON 7</text>
-  <line x1="870.86" y1="254" x2="870.86" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="870.86" y1="254" x2="870.86" y2="112" stroke="#161616" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="848.36" y="111.5" width="45" height="143" fill="#f7f7f4" style="animation:uncover-y 810ms steps(18,end) 630ms backwards"/>
-  <g class="fade" style="animation-delay:1440ms"><rect x="841.71" y="90" width="58.3" height="16" fill="#f7f7f4"/><text x="870.86" y="102" text-anchor="middle" class="mt" style="fill:#161616;font-weight:600">12h 55m</text></g>
-  <text x="870.86" y="276" text-anchor="middle" class="mt" style="fill:#161616;font-weight:600">TUE 8</text>
+  <line x1="90.29" y1="254" x2="90.29" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="90.29" y1="254" x2="90.29" y2="200" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="67.79" y="199.5" width="45" height="55" fill="#f7f7f4" style="animation:uncover-y 315ms steps(7,end) 150ms backwards"/>
+  <g class="fade" style="animation-delay:465ms"><rect x="64.59" y="178" width="51.4" height="16" fill="#f7f7f4"/><text x="90.29" y="190" text-anchor="middle" class="mt" style="fill:#161616">5h 22m</text></g>
+  <text x="90.29" y="276" text-anchor="middle" class="mt">WED 2</text>
+  <line x1="222.86" y1="254" x2="222.86" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="222.86" y1="254" x2="222.86" y2="160" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="200.36" y="159.5" width="45" height="95" fill="#f7f7f4" style="animation:uncover-y 540ms steps(12,end) 230ms backwards"/>
+  <g class="fade" style="animation-delay:770ms"><rect x="197.16" y="138" width="51.4" height="16" fill="#f7f7f4"/><text x="222.86" y="150" text-anchor="middle" class="mt" style="fill:#161616">8h 54m</text></g>
+  <text x="222.86" y="276" text-anchor="middle" class="mt">THU 3</text>
+  <line x1="355.43" y1="254" x2="355.43" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="355.43" y1="254" x2="355.43" y2="184" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="332.93" y="183.5" width="45" height="71" fill="#f7f7f4" style="animation:uncover-y 405ms steps(9,end) 310ms backwards"/>
+  <g class="fade" style="animation-delay:715ms"><rect x="333.18" y="162" width="44.5" height="16" fill="#f7f7f4"/><text x="355.43" y="174" text-anchor="middle" class="mt" style="fill:#161616">6h 7m</text></g>
+  <text x="355.43" y="276" text-anchor="middle" class="mt">FRI 4</text>
+  <line x1="488" y1="254" x2="488" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="488" y1="254" x2="488" y2="216" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="465.5" y="215.5" width="45" height="39" fill="#f7f7f4" style="animation:uncover-y 225ms steps(5,end) 390ms backwards"/>
+  <g class="fade" style="animation-delay:615ms"><rect x="462.3" y="194" width="51.4" height="16" fill="#f7f7f4"/><text x="488" y="206" text-anchor="middle" class="mt" style="fill:#161616">3h 16m</text></g>
+  <text x="488" y="276" text-anchor="middle" class="mt">SAT 5</text>
+  <line x1="620.57" y1="254" x2="620.57" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="620.57" y1="254" x2="620.57" y2="184" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="598.07" y="183.5" width="45" height="71" fill="#f7f7f4" style="animation:uncover-y 405ms steps(9,end) 470ms backwards"/>
+  <g class="fade" style="animation-delay:875ms"><rect x="594.87" y="162" width="51.4" height="16" fill="#f7f7f4"/><text x="620.57" y="174" text-anchor="middle" class="mt" style="fill:#161616">6h 18m</text></g>
+  <text x="620.57" y="276" text-anchor="middle" class="mt">SUN 6</text>
+  <line x1="753.14" y1="254" x2="753.14" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="753.14" y1="254" x2="753.14" y2="168" stroke="#161616" stroke-opacity="0.82" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="730.64" y="167.5" width="45" height="87" fill="#f7f7f4" style="animation:uncover-y 495ms steps(11,end) 550ms backwards"/>
+  <g class="fade" style="animation-delay:1045ms"><rect x="727.44" y="146" width="51.4" height="16" fill="#f7f7f4"/><text x="753.14" y="158" text-anchor="middle" class="mt" style="fill:#161616">7h 47m</text></g>
+  <text x="753.14" y="276" text-anchor="middle" class="mt">MON 7</text>
+  <line x1="885.71" y1="254" x2="885.71" y2="112" stroke="#161616" stroke-opacity="0.12" stroke-width="44" stroke-dasharray="6 2"/><line x1="885.71" y1="254" x2="885.71" y2="112" stroke="#161616" stroke-width="44" stroke-dasharray="6 2"/><rect class="cover-y" x="863.21" y="111.5" width="45" height="143" fill="#f7f7f4" style="animation:uncover-y 810ms steps(18,end) 630ms backwards"/>
+  <g class="fade" style="animation-delay:1440ms"><rect x="856.56" y="90" width="58.3" height="16" fill="#f7f7f4"/><text x="885.71" y="102" text-anchor="middle" class="mt" style="fill:#161616;font-weight:600">12h 55m</text></g>
+  <text x="885.71" y="276" text-anchor="middle" class="mt" style="fill:#161616;font-weight:600">TUE 8</text>
 </svg>

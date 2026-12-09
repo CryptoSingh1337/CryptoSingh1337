@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" fill="none" role="img" aria-labelledby="card-title card-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="992" height="248" viewBox="-8 -8 992 248" fill="none" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Currently</title>
   <desc id="card-desc">Working on: beacon, a feature flag management platform. Learning: Go, AI Engineering, German. Ask me about: Java &amp; Spring Boot, Distributed systems, System design, Rule engines. Reading: Designing Data-Intensive Applications</desc>
   <style>
@@ -30,19 +30,19 @@
       .fade, .cover-x, .cover-y, .blink { animation: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="959" height="231" rx="11.5" fill="#f7f7f4" stroke="#dadad3"/>
+  <rect x="0.5" y="0.5" width="975" height="231" rx="11.5" fill="#f7f7f4" stroke="#dadad3"/>
   <g class="fade">
     <rect x="24" y="28" width="7" height="7" rx="1.5" fill="#161616"/>
     <text x="40" y="35" class="ttl">CURRENTLY</text>
-    <text x="936" y="35" text-anchor="end" class="bdg">NOW</text>
-    <line x1="24" y1="50.5" x2="936" y2="50.5" stroke="#dadad3"/>
+    <text x="952" y="35" text-anchor="end" class="bdg">NOW</text>
+    <line x1="24" y1="50.5" x2="952" y2="50.5" stroke="#dadad3"/>
   </g>
 
   <g class="fade" style="animation-delay:100ms"><text x="24" y="88" class="lbl">WORKING ON</text><text x="176" y="88.5" class="bio">beacon, a feature flag management platform</text></g>
-  <line x1="24" y1="101.5" x2="936" y2="101.5" stroke="#dadad3"/>
+  <line x1="24" y1="101.5" x2="952" y2="101.5" stroke="#dadad3"/>
   <g class="fade" style="animation-delay:190ms"><text x="24" y="126" class="lbl">LEARNING</text><text x="176" y="126.5" class="bio">Go<tspan style="fill:#161616"> / </tspan>AI Engineering<tspan style="fill:#161616"> / </tspan>German</text></g>
-  <line x1="24" y1="139.5" x2="936" y2="139.5" stroke="#dadad3"/>
+  <line x1="24" y1="139.5" x2="952" y2="139.5" stroke="#dadad3"/>
   <g class="fade" style="animation-delay:280ms"><text x="24" y="164" class="lbl">ASK ME ABOUT</text><text x="176" y="164.5" class="bio">Java &amp; Spring Boot<tspan style="fill:#161616"> / </tspan>Distributed systems<tspan style="fill:#161616"> / </tspan>System design<tspan style="fill:#161616"> / </tspan>Rule engines</text></g>
-  <line x1="24" y1="177.5" x2="936" y2="177.5" stroke="#dadad3"/>
+  <line x1="24" y1="177.5" x2="952" y2="177.5" stroke="#dadad3"/>
   <g class="fade" style="animation-delay:370ms"><text x="24" y="202" class="lbl">READING</text><text x="176" y="202.5" class="bio">Designing Data-Intensive Applications</text></g>
 </svg>

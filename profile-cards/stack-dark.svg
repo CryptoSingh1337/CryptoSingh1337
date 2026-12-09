@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" fill="none" role="img" aria-labelledby="card-title card-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="992" height="266" viewBox="-8 -8 992 266" fill="none" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Tech stack</title>
   <desc id="card-desc">Tech stack. Languages: Java, Typescript, Go, Python, SQL. Frameworks: Spring Boot, Vue.js, Nuxt.js. Data: PostgreSQL, MySQL, Redis, RabbitMQ. Infra: Docker, AWS, GitHub Actions, Jenkins, Grafana.</desc>
   <style>
@@ -30,23 +30,23 @@
       .fade, .cover-x, .cover-y, .blink { animation: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="959" height="249" rx="11.5" fill="#0b0b0c" stroke="#27272b"/>
+  <rect x="0.5" y="0.5" width="975" height="249" rx="11.5" fill="#0b0b0c" stroke="#27272b"/>
   <g class="fade">
     <rect x="24" y="28" width="7" height="7" rx="1.5" fill="#ededed"/>
     <text x="40" y="35" class="ttl">TECH STACK</text>
-    <text x="936" y="35" text-anchor="end" class="bdg">17 TOOLS</text>
-    <line x1="24" y1="50.5" x2="936" y2="50.5" stroke="#27272b"/>
+    <text x="952" y="35" text-anchor="end" class="bdg">17 TOOLS</text>
+    <line x1="24" y1="50.5" x2="952" y2="50.5" stroke="#27272b"/>
   </g>
 
   <g class="fade" style="animation-delay:80ms"><text x="24" y="84" class="lbl">LANGUAGES</text></g>
   <g class="fade" style="animation-delay:140ms"><rect x="150.5" y="66.5" width="60" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="161" y="77" width="6" height="6" rx="1.5" fill="#b07219"/><text x="173" y="84.3" class="nm" style="font-size:12.5px">Java</text></g><g class="fade" style="animation-delay:165ms"><rect x="219.5" y="66.5" width="96" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="230" y="77" width="6" height="6" rx="1.5" fill="#3178c6"/><text x="242" y="84.3" class="nm" style="font-size:12.5px">Typescript</text></g><g class="fade" style="animation-delay:190ms"><rect x="324.5" y="66.5" width="48" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="335" y="77" width="6" height="6" rx="1.5" fill="#00add8"/><text x="347" y="84.3" class="nm" style="font-size:12.5px">Go</text></g><g class="fade" style="animation-delay:215ms"><rect x="381.5" y="66.5" width="74" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="392" y="77" width="6" height="6" rx="1.5" fill="#3572a5"/><text x="404" y="84.3" class="nm" style="font-size:12.5px">Python</text></g><g class="fade" style="animation-delay:240ms"><rect x="464.5" y="66.5" width="56" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="475" y="77" width="6" height="6" rx="1.5" fill="#e38c00"/><text x="487" y="84.3" class="nm" style="font-size:12.5px">SQL</text></g>
-  <line x1="24" y1="101.5" x2="936" y2="101.5" stroke="#27272b"/>
+  <line x1="24" y1="101.5" x2="952" y2="101.5" stroke="#27272b"/>
   <g class="fade" style="animation-delay:170ms"><text x="24" y="128" class="lbl">FRAMEWORKS</text></g>
   <g class="fade" style="animation-delay:355ms"><rect x="150.5" y="110.5" width="101" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="161" y="121" width="6" height="6" rx="1.5" fill="#6db33f"/><text x="173" y="128.3" class="nm" style="font-size:12.5px">Spring Boot</text></g><g class="fade" style="animation-delay:380ms"><rect x="260.5" y="110.5" width="69" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="271" y="121" width="6" height="6" rx="1.5" fill="#41b883"/><text x="283" y="128.3" class="nm" style="font-size:12.5px">Vue.js</text></g><g class="fade" style="animation-delay:405ms"><rect x="338.5" y="110.5" width="73" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="349" y="121" width="6" height="6" rx="1.5" fill="#00dc82"/><text x="361" y="128.3" class="nm" style="font-size:12.5px">Nuxt.js</text></g>
-  <line x1="24" y1="145.5" x2="936" y2="145.5" stroke="#27272b"/>
+  <line x1="24" y1="145.5" x2="952" y2="145.5" stroke="#27272b"/>
   <g class="fade" style="animation-delay:260ms"><text x="24" y="172" class="lbl">DATA</text></g>
   <g class="fade" style="animation-delay:520ms"><rect x="150.5" y="154.5" width="103" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="161" y="165" width="6" height="6" rx="1.5" fill="#4169e1"/><text x="173" y="172.3" class="nm" style="font-size:12.5px">PostgreSQL</text></g><g class="fade" style="animation-delay:545ms"><rect x="262.5" y="154.5" width="75" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="273" y="165" width="6" height="6" rx="1.5" fill="#4479a1"/><text x="285" y="172.3" class="nm" style="font-size:12.5px">MySQL</text></g><g class="fade" style="animation-delay:570ms"><rect x="346.5" y="154.5" width="65" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="357" y="165" width="6" height="6" rx="1.5" fill="#ff4438"/><text x="369" y="172.3" class="nm" style="font-size:12.5px">Redis</text></g><g class="fade" style="animation-delay:595ms"><rect x="420.5" y="154.5" width="91" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="431" y="165" width="6" height="6" rx="1.5" fill="#ff6600"/><text x="443" y="172.3" class="nm" style="font-size:12.5px">RabbitMQ</text></g>
-  <line x1="24" y1="189.5" x2="936" y2="189.5" stroke="#27272b"/>
+  <line x1="24" y1="189.5" x2="952" y2="189.5" stroke="#27272b"/>
   <g class="fade" style="animation-delay:350ms"><text x="24" y="216" class="lbl">INFRA</text></g>
   <g class="fade" style="animation-delay:710ms"><rect x="150.5" y="198.5" width="74" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="161" y="209" width="6" height="6" rx="1.5" fill="#2496ed"/><text x="173" y="216.3" class="nm" style="font-size:12.5px">Docker</text></g><g class="fade" style="animation-delay:735ms"><rect x="233.5" y="198.5" width="61" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="244" y="209" width="6" height="6" rx="1.5" fill="#ff9900"/><text x="256" y="216.3" class="nm" style="font-size:12.5px">AWS</text></g><g class="fade" style="animation-delay:760ms"><rect x="303.5" y="198.5" width="121" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="314" y="209" width="6" height="6" rx="1.5" fill="#2088ff"/><text x="326" y="216.3" class="nm" style="font-size:12.5px">GitHub Actions</text></g><g class="fade" style="animation-delay:785ms"><rect x="433.5" y="198.5" width="78" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="444" y="209" width="6" height="6" rx="1.5" fill="#d24939"/><text x="456" y="216.3" class="nm" style="font-size:12.5px">Jenkins</text></g><g class="fade" style="animation-delay:810ms"><rect x="520.5" y="198.5" width="79" height="27" rx="6" fill="#121214" stroke="#27272b"/><rect x="531" y="209" width="6" height="6" rx="1.5" fill="#f46800"/><text x="543" y="216.3" class="nm" style="font-size:12.5px">Grafana</text></g>
 </svg>

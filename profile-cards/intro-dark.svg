@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="287" viewBox="0 0 960 287" fill="none" role="img" aria-labelledby="card-title card-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="992" height="303" viewBox="-8 -8 992 303" fill="none" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Saransh Kumar</title>
   <desc id="card-desc">Hi, I&apos;m Saransh Kumar. Backend Engineer in Delhi. I build scalable, high-performance backend systems, from APIs and distributed services to data-intensive platforms. Primarily working with Java, exploring Go and AI-powered systems.</desc>
   <style>
@@ -30,7 +30,7 @@
       .fade, .cover-x, .cover-y, .blink { animation: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="959" height="286" rx="11.5" fill="#0b0b0c" stroke="#27272b"/>
+  <rect x="0.5" y="0.5" width="975" height="286" rx="11.5" fill="#0b0b0c" stroke="#27272b"/>
 
   <g class="fade" style="animation-delay:60ms">
     <text x="40" y="72" class="lbl">HI, I’M</text>
