@@ -28,7 +28,7 @@
   "currently": [
     { "label": "Working on", "items": ["beacon, a feature flag management platform"] },
     { "label": "Learning", "items": ["Go", "AI Engineering", "German"] },
-    { "label": "Ask me about", "items": ["Java", "System design", "Postgres indexing"] },
+    { "label": "Ask me about", "items": ["Java & Spring Boot", "Distributed systems", "System design", "Rule engines"] },
     { "label": "Reading", "items": ["Designing Data-Intensive Applications"] }
   ],
   "stack": [
