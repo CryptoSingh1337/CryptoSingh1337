@@ -49,7 +49,7 @@
       "name": "Themis",
       "description": "Themis is a rule and decision management platform for teams that need to author, review, version, build, and deploy business logic with confidence.",
       "badge": "At LoadShare",
-      "tags": ["Java", "Spring Boot", "PostgreSQL", "Nuxt.js", "AWS", "Jenkins", "Github Actions", "Docker"]
+      "tags": ["Java", "Spring Boot", "Spring AI", "PostgreSQL", "Nuxt.js", "AWS"]
     }
   ],
   "wakatime": {
