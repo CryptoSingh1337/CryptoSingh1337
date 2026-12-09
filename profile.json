@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/CryptoSingh1337/profile-readme-generator/master/profile.schema.json",
+  "name": "Saransh Kumar",
+  "role": "Backend Engineer",
+  "location": "Delhi",
+  "bio": "I build scalable, high-performance backend systems, from APIs and distributed services to data-intensive platforms. Primarily working with Java, exploring Go and AI-powered systems.",
+  "highlights": [
+    "distributed systems",
+    "backend engineering",
+    "open source",
+    "AI engineering"
+  ],
+  "links": [
+    { "type": "website", "url": "https://www.saransh.pro/", "label": "saransh.pro", "primary": true },
+    { "type": "github", "url": "https://github.com/CryptoSingh1337", "sublabel": "@CryptoSingh1337" },
+    { "type": "linkedin", "url": "https://linkedin.com/in/saransh-kumar-2k19/" },
+    { "type": "medium", "url":  "https://medium.com/@cryptosingh1337" },
+    { "type": "email", "url": "lunaticdevs1337@gmail.com" }
+  ],
+  "terminal": {
+    "title": "saransh@profile: ~",
+    "commands": [
+      { "command": "whoami", "output": ["saransh kumar · backend engineer · delhi"] },
+      { "command": "uptime", "output": ["coding for {total_hours} since {since} · {week_total} this week"] },
+      { "command": "cat motto.txt", "output": ["Keep grinding and keep exploring."] }
+    ]
+  },
+  "currently": [
+    { "label": "Working on", "items": ["beacon, a feature flag management platform"] },
+    { "label": "Learning", "items": ["Go", "AI Engineering", "German"] },
+    { "label": "Ask me about", "items": ["Java", "System design", "Postgres indexing"] },
+    { "label": "Reading", "items": ["Designing Data-Intensive Applications"] }
+  ],
+  "stack": [
+    { "group": "Languages", "items": ["Java", "Typescript", "Go", "Python", "SQL"] },
+    { "group": "Frameworks", "items": ["Spring Boot", "Vue.js", "Nuxt.js"] },
+    { "group": "Data", "items": ["PostgreSQL", "MySQL", "Redis", "RabbitMQ"] },
+    { "group": "Infra", "items": ["Docker", "AWS", "GitHub Actions", "Jenkins", "Grafana"] }
+  ],
+  "projects": [
+    {
+      "name": "Beacon",
+      "description": "Beacon is a high-performance Go-based feature flag platform with a custom rule engine (~400 ns evaluation), dynamic rollouts, multi-environment support, RBAC, and audit trails.",
+      "url": "https://beacon.saransh.pro/",
+      "badge": "",
+      "tags": ["Go", "Nuxt.js", "PostgreSQL", "Antlr"]
+    },
+    {
+      "name": "Themis",
+      "description": "Themis is a rule and decision management platform for teams that need to author, review, version, build, and deploy business logic with confidence.",
+      "badge": "At LoadShare",
+      "tags": ["Java", "Spring Boot", "PostgreSQL", "Nuxt.js", "AWS", "Jenkins", "Github Actions", "Docker"]
+    }
+  ],
+  "wakatime": {
+    "showAiCost": true,
+    "excludeLanguages": ["Markdown", "JSON", "YAML", "XML", "Text", "Other"]
+  },
+  "layout": ["intro", "links", "currently", "stack", "wakatime", "github", "projects", "footer"]
+}
