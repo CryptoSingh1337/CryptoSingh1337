@@ -40,7 +40,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-cards/currently-dark.svg">
-  <img alt="Working on: beacon, a feature flag management platform. Learning: Go, AI Engineering, German. Ask me about: Java, System design, Postgres indexing. Reading: Designing Data-Intensive Applications" src="profile-cards/currently-light.svg" width="100%">
+  <img alt="Working on: beacon, a feature flag management platform. Learning: Go, AI Engineering, German. Ask me about: Java &amp; Spring Boot, Distributed systems, System design, Rule engines. Reading: Designing Data-Intensive Applications" src="profile-cards/currently-light.svg" width="100%">
 </picture>
 
 <picture>
