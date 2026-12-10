@@ -2,7 +2,7 @@ name: Profile README
 
 on:
   schedule:
-    - cron: '30 0 * * *' # every day at 00:30 UTC
+    - cron: '40 18 * * *' # every day at 00:10 IST
   workflow_dispatch:
   push:
     paths: [profile.json]
