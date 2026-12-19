@@ -6,7 +6,7 @@
     @keyframes fade-in { from { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { .fade { animation: none; } }
   </style>
-  <g class="fade" style="animation-delay:320ms">
+  <g class="fade" style="animation-delay:240ms">
     <rect x="0.5" y="0.5" width="91" height="39" rx="8" fill="#f7f7f4" stroke="#dadad3"/>
     <text x="16" y="24.5" style="font-family:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:13.5px;font-weight:600;fill:#161616">Email</text>
     <path d="M67 25l8-8m-6 0h6v6" stroke="#67675f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>

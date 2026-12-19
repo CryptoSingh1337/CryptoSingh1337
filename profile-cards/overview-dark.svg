@@ -34,7 +34,7 @@
   <g class="fade">
     <rect x="24" y="28" width="7" height="7" rx="1.5" fill="#ededed"/>
     <text x="40" y="35" class="ttl">CODING ACTIVITY</text>
-    <text x="456" y="35" text-anchor="end" class="bdg">UPDATED DEC 18</text>
+    <text x="456" y="35" text-anchor="end" class="bdg">UPDATED DEC 19</text>
     <line x1="24" y1="50.5" x2="456" y2="50.5" stroke="#27272b"/>
   </g>
 
