@@ -12,7 +12,6 @@
   ],
   "links": [
     { "type": "website", "url": "https://www.saransh.pro/", "label": "saransh.pro", "primary": true },
-    { "type": "github", "url": "https://github.com/CryptoSingh1337", "sublabel": "@CryptoSingh1337" },
     { "type": "linkedin", "url": "https://linkedin.com/in/saransh-kumar-2k19/" },
     { "type": "medium", "url":  "https://medium.com/@cryptosingh1337" },
     { "type": "email", "url": "lunaticdevs1337@gmail.com" }
